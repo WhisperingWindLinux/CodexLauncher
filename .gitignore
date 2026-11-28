@@ -1,0 +1,16 @@
+/build/
+/build-*/
+/.qtcreator/
+*.user
+/.DS_Store
+/tmp/
+/diagnostics/
+*.log
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+auth.json
+/.codex-launcher/
+/profiles/
+/probe/
