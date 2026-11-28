@@ -11,6 +11,5 @@
 *.db-wal
 *.db-shm
 auth.json
-/.codex-launcher/
-/profiles/
-/probe/
+auth.json.bak
+/.codex-profile-manager/
